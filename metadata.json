@@ -1,0 +1,6 @@
+{
+  "name": "Chemical Engineering Careers Guide",
+  "description": "Complete interactive editorial edition of the Chemical Engineering Careers Guide with all active external references [E1]-[E12], official portals, and single-file HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
