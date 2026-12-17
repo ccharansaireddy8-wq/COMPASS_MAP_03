@@ -12,23 +12,97 @@ export interface SubcategoryCompendiumEntry {
 }
 
 export const SWISS_GUIDE_MANIFEST: Record<string, SwissGuideManifestEntry> = {
-  // Cluster A
-  'Mathematics and Computing': {
-    slug: 'mathematics-and-computing',
-    title: 'Mathematics & Computing Careers',
+  // Cluster A — AI & Data Intelligence
+  'Artificial Intelligence': {
+    slug: 'artificial-intelligence',
+    title: 'Artificial Intelligence Careers',
   },
   'Data Science': {
     slug: 'data-science',
     title: 'Data Science Careers',
   },
+  'Mathematics and Computing': {
+    slug: 'mathematics-and-computing',
+    title: 'Mathematics & Computing Careers',
+  },
+  'Generative AI & LLMs': {
+    slug: 'generative-ai-llms',
+    title: 'Generative AI & LLMs Careers',
+  },
+  'Computer Vision': {
+    slug: 'computer-vision',
+    title: 'Computer Vision Careers',
+  },
+  'MLOps': {
+    slug: 'mlops',
+    title: 'MLOps Careers',
+  },
+  'Big Data Engineering': {
+    slug: 'big-data-engineering',
+    title: 'Big Data Engineering Careers',
+  },
+  'Natural Language Processing': {
+    slug: 'natural-language-processing',
+    title: 'Natural Language Processing Careers',
+  },
+  // Cluster A — Information & Software
+  'Information Science & Engineering (ISE)': {
+    slug: 'information-science-ise',
+    title: 'Information Science & Engineering Careers',
+  },
+  'Cloud Computing': {
+    slug: 'cloud-computing',
+    title: 'Cloud Computing Careers',
+  },
+  'SaaS Platforms': {
+    slug: 'saas-platforms',
+    title: 'SaaS Platforms Careers',
+  },
+  'DevOps & SRE': {
+    slug: 'devops-sre',
+    title: 'DevOps & SRE Careers',
+  },
+  'Web3 & Blockchain': {
+    slug: 'web3-blockchain',
+    title: 'Web3 & Blockchain Careers',
+  },
+  'Full-Stack Development': {
+    slug: 'full-stack-development',
+    title: 'Full-Stack Development Careers',
+  },
+  // Cluster A — Security & Frontier Tech
   'Cyber Security': {
     slug: 'cyber-security',
     title: 'Cyber Security Careers',
+  },
+  'Quantum Computing': {
+    slug: 'quantum-computing',
+    title: 'Quantum Computing Careers',
+  },
+  'Ethical Hacking & Pen-Testing': {
+    slug: 'ethical-hacking-pen-testing',
+    title: 'Ethical Hacking & Pen-Testing Careers',
+  },
+  'Cryptography': {
+    slug: 'cryptography',
+    title: 'Cryptography Careers',
+  },
+  'Edge Computing': {
+    slug: 'edge-computing',
+    title: 'Edge Computing Careers',
+  },
+  'Extended Reality (AR/VR/XR)': {
+    slug: 'extended-reality-ar-vr-xr',
+    title: 'Extended Reality (AR/VR/XR) Careers',
   },
   // Cluster B
   'Mechanical Engineering': {
     slug: 'mechanical-engineering',
     title: 'Mechanical Engineering Careers',
+  },
+  'Civil Engineering': {
+    slug: 'civil-engineering',
+    title: 'Civil Engineering Careers',
   },
   // Cluster F — Film, Music & Digital Media
   'Film Industry': {
@@ -178,6 +252,22 @@ export const SWISS_GUIDE_MANIFEST: Record<string, SwissGuideManifestEntry> = {
 };
 
 export const SUBCATEGORY_COMPENDIUMS: Record<string, SubcategoryCompendiumEntry> = {
+  'Information & Software': {
+    clusterId: 'A',
+    subcategoryName: 'Information & Software',
+    slug: 'compendium-info-software',
+    title: 'Information & Software — 6-Sector Compendium',
+    subtitle:
+      'Combined 6-discipline compendium covering Information Science (ISE), Cloud Computing, SaaS Platforms, DevOps & SRE, Web3 & Blockchain, and Full-Stack Development.',
+  },
+  'Security & Frontier Tech': {
+    clusterId: 'A',
+    subcategoryName: 'Security & Frontier Tech',
+    slug: 'compendium-security-frontier',
+    title: 'Security & Frontier Tech — 6-Sector Compendium',
+    subtitle:
+      'Combined 6-discipline compendium covering Cyber Security, Quantum Computing, Ethical Hacking & Pen-Testing, Cryptography, Edge Computing, and Extended Reality (XR).',
+  },
   'Fitness, Wellness & Events': {
     clusterId: 'F',
     subcategoryName: 'Fitness, Wellness & Events',

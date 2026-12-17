@@ -749,6 +749,512 @@ export const DEEP_DIVE_OVERRIDES: Record<string, SectorDeepDiveData> = {
     quotes: [
       { text: 'Employers repeatedly flag hands-on gaps—solid networking, log analysis, and clear remediation reports beat memorised tool names every time.' }
     ]
+  },
+  'Civil Engineering': {
+    subfields: [
+      'Structural & Seismic Design (RCC/Steel/Bridges)',
+      'Geotechnical Engineering, Foundations & Tunnelling',
+      'Transportation, Highways, Railways & Metro Systems',
+      'Water Resources, Hydraulics & Environmental Engineering',
+      'Construction Management, Planning, Billing & QS (EPC)',
+      'BIM, Digital Twins, GIS & Computational Design (ConTech)',
+      'Urban Planning, Smart Cities & Real Estate (RERA)',
+      'Construction Materials, Concrete Tech & QA/QC Forensics'
+    ],
+    paths: {
+      jobs: 'Site/Execution Engineer, Structural Design Engineer, BIM Coordinator, Highway/Transportation Engineer, Geotechnical Engineer, Quantity Surveyor, and Planning Manager at Tier-1 EPCs (L&T, Tata Projects, Afcons), GCCs (AECOM, WSP, Jacobs), and PSUs/PWD.',
+      startup: 'Boutique structural/DPR consultancy, drone/LiDAR & GIS surveying, BIM outsourcer, NABL materials testing lab, or ConTech supply-chain & 3D concrete printing ventures after required municipal/RERA registrations.',
+      abroad: 'Steady global infrastructure demand across the US (BLS median US$100,840/yr, +6% growth 2025–35), UK Shortage/Skilled Worker routes, Canada (NOC 21300), Australia, Germany, and GCC mega-projects.'
+    },
+    privateTrack: {
+      roles: 'GET / Site Execution Engineer, Structural Design Trainee, BIM Modeller, Junior Quantity Surveyor',
+      skills: 'IS 456 / IS 1893 / NBC 2016 codes, AutoCAD, Revit BIM, STAAD.Pro / ETABS, Civil 3D, Primavera P6, Bar Bending Schedules (BBS), BOQ & RA billing, and concrete QA/QC.',
+      proof: 'End-to-end G+4 RCC structural STAAD/ETABS analysis + Revit 3D/4D BIM coordination model + verified BBS, BOQ & Primavera P6 schedule package.'
+    },
+    govtTrack: {
+      exams: 'GATE Civil Engineering (CE) for PSUs (IOCL/NTPC/NHAI/PGCIL) & IIT/NIT M.Tech, UPSC Engineering Services (ESE/IES), SSC JE (Civil), RRB JE, and State PSC AE/JE (PWD/Irrigation).',
+      syllabus: 'Structural Analysis, RCC & Steel Design, Soil Mechanics & Foundations, Fluid Mechanics & Hydrology, Transportation & Surveying, Environmental Engineering, Construction Materials & Management.',
+      deadlines: 'GATE CE: Feb | UPSC ESE Prelims: Jan (notification Sep) | JEE Main/JoSAA: Jan–Jul | SSC JE & State AE: check official portals.'
+    },
+    quotes: [
+      { text: 'Site execution builds raw constructability judgement early, while pairing BIS/IS-code fundamentals with BIM and Primavera P6 prevents career stagnation in low-margin contracting.' }
+    ]
+  },
+  'Artificial Intelligence': {
+    subfields: [
+      'Machine Learning Engineer (Production Systems & Ranking)',
+      'Applied Scientist (Algorithms & Domain Research)',
+      'AI Inference & CUDA GPU Performance Engineer',
+      'Distributed AI Pre-Training & Compute Infrastructure',
+      'AI Application & Evaluation Engineer (Product AI)',
+      'AI Alignment, Red-Teaming & Governance Specialist'
+    ],
+    paths: {
+      jobs: 'ML Engineer, Applied Scientist, AI Inference/CUDA Engineer, and AI Systems Engineer across Bengaluru/Hyderabad/NCR GCCs, consumer tech, and AI research labs.',
+      startup: 'Vertical B2B AI workflow systems, GPU inference optimisation SaaS, or automated evaluation & guardrail tooling.',
+      abroad: 'High global demand across the US, UK, Canada, Singapore, Switzerland, and EU research/product labs.'
+    },
+    privateTrack: {
+      roles: 'Junior ML Engineer, Applied AI Engineer (SWE+ML), AI Inference Engineer',
+      skills: 'Linear Algebra & Optimisation, PyTorch, Python/C++ systems, FastAPI/vLLM model serving, CUDA profiling, and automated benchmark evaluation.',
+      proof: 'Trained domain model or fine-tuned inference service with reproducible offline benchmarks, latency p95 numbers, and clean FastAPI/vLLM code.'
+    },
+    govtTrack: {
+      exams: 'GATE Data Science & AI (DA), GATE CS, IIITH PGEE, ISRO/DRDO/NIC Scientist-B, and IndiaAI Mission fellowships.',
+      syllabus: 'Probability & Statistics, Linear Algebra, Calculus & Optimisation, Machine Learning, Deep Learning & Computer Systems.',
+      deadlines: 'GATE DA/CS: Feb | IIITH PGEE: May | JEE Main/Adv: Jan–Jun.'
+    },
+    quotes: [
+      { text: 'Indian AI pay separates shallow API-demo wrappers steeply from engineers who understand mathematics, training diagnostics, and low-latency GPU inference.' }
+    ]
+  },
+  'Generative AI & LLMs': {
+    subfields: [
+      'Enterprise RAG & Hybrid Search Architect',
+      'LLM Post-Training, Fine-Tuning & Alignment (LoRA/DPO)',
+      'Agentic Systems & MCP Tool-Orchestration Engineer',
+      'LLM Serving, Quantization & Latency Infrastructure',
+      'LLM Evaluation, Quality & Data Curation Engineer',
+      'Multimodal & Voice-Agent Engineer (ASR + LLM + TTS)'
+    ],
+    paths: {
+      jobs: 'GenAI Engineer, Enterprise RAG Architect, LLM Post-Training Engineer, and AI Evaluation Lead at enterprise SaaS firms, GCCs, and AI-native startups.',
+      startup: 'Domain-specific enterprise copilots with auditable citations, deterministic LLM eval platforms, or voice-agent workflows.',
+      abroad: 'Strong hiring across US/UK AI labs, Enterprise SaaS hubs, and Singapore.'
+    },
+    privateTrack: {
+      roles: 'Junior GenAI Engineer, LLM Evaluation Analyst, RAG Systems Developer',
+      skills: 'Transformer/KV-cache fundamentals, Hybrid Search (BM25 + vector), vLLM/SGLang quantization, LoRA/DPO fine-tuning, and hallucination evaluation.',
+      proof: 'Documented hybrid RAG + reranker system with a deterministic evaluation harness comparing accuracy, latency, and token cost.'
+    },
+    govtTrack: {
+      exams: 'GATE DA, GATE CS, IIITH PGEE, and Bhashini / IndiaAI Mission sovereign foundational model projects.',
+      syllabus: 'Transformer architectures, attention/KV-cache math, Information Retrieval, Distributed Inference & Responsible AI guardrails.',
+      deadlines: 'GATE DA/CS: Feb | IIITH PGEE: May | IndiaAI calls: rolling.'
+    },
+    quotes: [
+      { text: 'Production GenAI value lives in reliable retrieval, disciplined evaluation harnesses, and cost-controlled serving—not brittle prompt templates.' }
+    ]
+  },
+  'Computer Vision': {
+    subfields: [
+      'Applied Detection, Segmentation & Document VLM',
+      'Edge Vision & C++ DeepStream / TensorRT Optimisation',
+      '3D Computer Vision, Stereo Geometry & SLAM',
+      'Automotive ADAS & BEV Perception Systems',
+      'Medical Imaging & Computational Pathology',
+      'Computational Photography & Camera ISP Pipelines'
+    ],
+    paths: {
+      jobs: 'Computer Vision Engineer, ADAS Perception Engineer, Edge DeepStream Developer, and 3D SLAM Scientist at automotive OEMs, robotics firms, semiconductor GCCs, and med-imaging companies.',
+      startup: 'Automated factory visual QA inspection, farm/drone crop diagnostics, or warehouse vision telemetry.',
+      abroad: 'Strong demand in US, Germany (automotive), Japan, Singapore, and Switzerland.'
+    },
+    privateTrack: {
+      roles: 'Junior Computer Vision Engineer, Perception Data Engineer, Edge Vision Developer',
+      skills: 'Projective Geometry & Camera Calibration, OpenCV, PyTorch, TensorRT/ONNX INT8 quantisation, C++ DeepStream, and Visual SLAM.',
+      proof: 'Real-time C++/TensorRT quantized vision pipeline on edge video with FPS, mAP, and lighting/occlusion failure diagnostics.'
+    },
+    govtTrack: {
+      exams: 'GATE DA, GATE CS, GATE EC, IIITH PGEE, ISRO/DRDO Scientist-B (remote sensing & aerospace imaging).',
+      syllabus: 'Image Physics & Optics, Epipolar Geometry, CNN/ViT/BEV Architectures, C++ Hardware Acceleration & Edge Deployment.',
+      deadlines: 'GATE DA/CS/EC: Feb | IIITH PGEE: May.'
+    },
+    quotes: [
+      { text: 'Computer Vision pay jumps once engineers graduate from Python webcam demos to camera geometry, lighting edge cases, and C++ TensorRT edge inference.' }
+    ]
+  },
+  'MLOps': {
+    subfields: [
+      'ML Platform Engineering (Golden Paths & Kubernetes)',
+      'Feature Platforms & Train-Serve Parity',
+      'Model Serving, Triton & Multi-GPU Fleet Ops',
+      'Model Observability, Drift & Automated Retraining',
+      'CI/CD/CT Pipelines & Data Lineage',
+      'AI Compute Scheduling & GPU FinOps'
+    ],
+    paths: {
+      jobs: 'MLOps Engineer, ML Platform Engineer, GPU Serving Engineer, and AI Infrastructure Architect at banks, unicorns, hyperscalers, and global GCCs.',
+      startup: 'GPU cluster cost-optimisation tooling, automated eval-and-rollback CI platforms, or managed model serving.',
+      abroad: 'High demand in US, UK, Germany, Netherlands, and Singapore.'
+    },
+    privateTrack: {
+      roles: 'Junior MLOps Engineer, ML Platform Associate, AI DevOps Engineer',
+      skills: 'Linux & Kubernetes, Docker multi-stage builds, MLflow/Kubeflow, Triton Inference Server / vLLM, Prometheus/Grafana drift monitoring, and GPU FinOps.',
+      proof: 'End-to-end automated CI/CD/CT repo deploying a quantized model on Kubernetes with Prometheus latency alerts and automated rollback.'
+    },
+    govtTrack: {
+      exams: 'GATE CS, GATE DA, NIC/C-DAC Scientist/Engineer roles, and National Supercomputing Mission / AIRAWAT infra tracks.',
+      syllabus: 'Linux & Containers, Distributed Training/Serving Infrastructure, Feature Stores, Reproducible Pipelines & GPU Cost Governance.',
+      deadlines: 'GATE CS/DA: Feb | NIC/C-DAC notifications: check official portals.'
+    },
+    quotes: [
+      { text: 'MLOps earns a structural premium over standard DevOps because you bridge Kubernetes reliability with GPU memory physics and silent model drift.' }
+    ]
+  },
+  'Big Data Engineering': {
+    subfields: [
+      'Batch & Open Lakehouse Engineering (Spark / Iceberg)',
+      'Real-Time Streaming & CDC Platforms (Kafka / Flink)',
+      'Analytics Engineering & Semantic Warehouses (dbt / SQL)',
+      'Data Platform Infrastructure & Open Catalogs',
+      'Data Warehouse FinOps & DuckDB Single-Node Efficiency',
+      'Data Governance, Lineage & DPDP Privacy Engineering'
+    ],
+    paths: {
+      jobs: 'Data Engineer, Streaming Platform Engineer, Analytics Engineer (dbt), and Lakehouse Architect at fintechs, e-commerce leaders, and tier-1 GCCs.',
+      startup: 'DPDP-compliant PII lineage scanners, open Iceberg lakehouse migrations, or warehouse FinOps cost-cutting consultancies.',
+      abroad: 'Consistently strong hiring across USA, Canada, UK, Australia, and Singapore.'
+    },
+    privateTrack: {
+      roles: 'Junior Data Engineer, Analytics Platform Engineer, Streaming Engineer',
+      skills: 'Advanced Analytical SQL, Apache Spark, Kafka & Flink CDC, Apache Iceberg/Delta Lake, dbt Core, Airflow/Dagster, and DuckDB/Polars.',
+      proof: 'Idempotent Kafka-to-Iceberg streaming + batch lakehouse pipeline with automated dbt data-quality tests and partition cost benchmarks.'
+    },
+    govtTrack: {
+      exams: 'GATE CS, GATE DA, NIC Technical Officer, RBI/SEBI Data Engineering tracks, and UIDAI/NPCI DPI engineering.',
+      syllabus: 'Distributed Storage & Parquet/Iceberg internals, Streaming Semantics, Query Optimisation, Data Contracts & DPDP Act compliance.',
+      deadlines: 'GATE CS/DA: Feb | NIC/NPCI cycles: rolling.'
+    },
+    quotes: [
+      { text: 'Modern Data Engineering rewards open lakehouse architecture, clean SQL/dbt data contracts, and warehouse FinOps—never legacy UI drag-and-drop tools.' }
+    ]
+  },
+  'Natural Language Processing': {
+    subfields: [
+      'Neural Search, Information Retrieval & Ranking',
+      'Multilingual & Indic Language NLP (Bhashini)',
+      'Automatic Speech Recognition (ASR) & Dialects',
+      'Neural Text-to-Speech (TTS) & Conversational Prosody',
+      'Clinical/Legal Extraction & DPDP PII Redaction',
+      'Computational Linguistics & Evaluation Benchmarks'
+    ],
+    paths: {
+      jobs: 'NLP Engineer, Search Relevance Scientist, Speech/ASR Engineer, and Multilingual AI Engineer across e-commerce search teams, voice-AI startups, and Sovereign Indic labs.',
+      startup: 'Indic code-mixed voice support bots, vernacular compliance document parsers, or domain search-ranking SaaS.',
+      abroad: 'Strong demand in US, UK, Ireland, Singapore, and multilingual European AI labs.'
+    },
+    privateTrack: {
+      roles: 'Junior NLP Engineer, Search Quality Engineer, Speech Processing Associate',
+      skills: 'Unicode & Indic Tokenisation hygiene, BM25 + Cross-Encoder Rerankers, Conformer/Whisper ASR fine-tuning, NER/PII redaction, and NDCG/WER evaluation.',
+      proof: 'Domain hybrid-search ranker or code-mixed Indic ASR/NLP benchmark showing measurable NDCG@10 or WER error reductions.'
+    },
+    govtTrack: {
+      exams: 'GATE DA, GATE CS, IIITH PGEE, Bhashini / AI4Bharat research grants, and C-DAC language technology posts.',
+      syllabus: 'Phonetics & Unicode morphology, Information Retrieval metrics (MRR/NDCG), Speech DSP, Sequence Models & Privacy-Safe PII Redaction.',
+      deadlines: 'GATE DA/CS: Feb | IIITH PGEE: May.'
+    },
+    quotes: [
+      { text: 'Deep NLP careers thrive in India on code-mixed Indic voice, high-stakes search relevance, and DPDP-compliant extraction where generic chatbots fail.' }
+    ]
+  },
+  'Information Science & Engineering (ISE)': {
+    subfields: [
+      'Distributed Backend & Microservices Systems',
+      'Database Internals & Storage Engines',
+      'India Stack DPI & Payment Switch Engineering',
+      'Systems, Compilers & Core Infrastructure',
+      'Enterprise Integration & Legacy Modernisation',
+      'SDET, Chaos Engineering & Load Performance'
+    ],
+    paths: {
+      jobs: 'Software Engineer (SDE-1/2), Backend Systems Engineer, Distributed Infrastructure Engineer, and DPI Engineer across product unicorns, global GCCs, and fintech switches.',
+      startup: 'Developer tools, B2B API infrastructure, high-throughput financial/logistics SaaS, or legacy modernisation consultancies.',
+      abroad: 'Universal global engineering demand across US, Europe, UK, Singapore, Canada, and Australia.'
+    },
+    privateTrack: {
+      roles: 'Software Development Engineer (SDE-1), Backend Systems Engineer, Platform SDET',
+      skills: 'Data Structures & Algorithms, Operating Systems & Linux Concurrency, Relational Database internals (ACID/indexing), Go/Java/Rust/TypeScript, and Distributed Systems.',
+      proof: 'Multi-threaded networked system or concurrent backend service benchmarked under load tests with clean schema migrations and observability.'
+    },
+    govtTrack: {
+      exams: 'GATE CS, IIITH PGEE, NIC Scientist-B, C-DAC, ISRO/DRDO, and public digital infrastructure cohorts (NPCI/ONDC).',
+      syllabus: 'Algorithms & Complexity, OS & Virtual Memory, Computer Networks, Relational Databases, Compilers & Distributed Consensus.',
+      deadlines: 'JEE/KCET/COMEDK: Jan–May | GATE CS: Feb | NIC/ISRO: check official portals.'
+    },
+    quotes: [
+      { text: 'ISE/CS compensation diverges radically between framework-level CRUD assembly and strong computer-science fundamentals in systems, concurrency, and SQL.' }
+    ]
+  },
+  'Cloud Computing': {
+    subfields: [
+      'Cloud Infrastructure & Terraform IaC Automation',
+      'Cloud FinOps & Unit Economics Architecture',
+      'Cloud Networking, Transit & Hybrid Connectivity',
+      'Cloud Security & Zero-Trust Identity (IAM / CNAPP)',
+      'Solutions Architecture (AWS / Azure / GCP)',
+      'Multi-Region Disaster Recovery & Sovereign Residency'
+    ],
+    paths: {
+      jobs: 'Cloud Engineer, Terraform IaC Specialist, Cloud Security Architect, FinOps Lead, and Solutions Architect across hyperscalers, sovereign cloud providers, and tier-1 GCCs.',
+      startup: 'Automated Cloud FinOps cost-reduction audits, multi-region DPDP compliance landing zones, or managed Kubernetes consulting.',
+      abroad: 'High global mobility for certified Cloud & Network Architects across US, UK, Germany, Singapore, and Australia.'
+    },
+    privateTrack: {
+      roles: 'Associate Cloud Engineer, Terraform Infra Engineer, Cloud Security Associate',
+      skills: 'Linux & CIDR/BGP/DNS Networking, Terraform / OpenTofu IaC, Least-Privilege IAM, Kubernetes networking, and FinOps cost-allocation modelling.',
+      proof: 'Reproducible multi-tier VPC + EKS/GKE Terraform repository with automated policy-as-code checks and documented monthly cost breakdown.'
+    },
+    govtTrack: {
+      exams: 'GATE CS, C-DAC CCAT, NIC MeghRaj Government Cloud roles, and MeitY sovereign cloud empanelment standards.',
+      syllabus: 'Virtualisation & Hypervisors, Cloud Networking (VPC/Transit/TLS), Infrastructure-as-Code, IAM Identity & Disaster Recovery RPO/RTO.',
+      deadlines: 'GATE CS: Feb | C-DAC CCAT: Jul & Jan cycles.'
+    },
+    quotes: [
+      { text: 'Console clicking hits a hard salary ceiling; durable cloud careers combine CIDR networking depth, Terraform IaC, IAM security, and FinOps unit economics.' }
+    ]
+  },
+  'SaaS Platforms': {
+    subfields: [
+      'Product Engineering (End-to-End SaaS Ownership)',
+      'Multi-Tenant Platform & Isolation Architecture',
+      'Enterprise Identity, SSO (SAML/SCIM) & RBAC',
+      'SaaS Billing, Subscription Ledgers & Metering',
+      'Public APIs, Webhooks & Integration Marketplaces',
+      'SaaS Growth, Product Analytics & Experimentation'
+    ],
+    paths: {
+      jobs: 'Product Engineer, Multi-Tenant Platform Architect, Billing/Identity Engineer, and Integrations Lead at India-to-Global B2B SaaS firms in Bengaluru, Chennai, and NCR.',
+      startup: 'Focused vertical micro-SaaS for regulated Indian SMEs or global B2B developer/workflow teams.',
+      abroad: 'Direct remote and relocation opportunities with US/EU B2B SaaS companies hiring product-minded engineers.'
+    },
+    privateTrack: {
+      roles: 'Product Engineer (SDE-1/2), Full-Stack SaaS Engineer, Platform Integrations Engineer',
+      skills: 'TypeScript/React/Next.js, PostgreSQL Row-Level Security (RLS) multi-tenancy, SAML/OIDC SSO, idempotent webhook queues, and Stripe/Razorpay ledger integrity.',
+      proof: 'Live multi-tenant B2B SaaS application implementing workspace RBAC, idempotent webhook billing, audit logs, and role-scoped Postgres RLS.'
+    },
+    govtTrack: {
+      exams: 'Open B2B DPI/ONDC/GeM SaaS integration pathways; GATE CS optional for systems grounding rather than a licensing gate.',
+      syllabus: 'Multi-tenant Database Isolation, Enterprise SSO/SCIM, Idempotent Event-Driven Billing, Public API Rate-Limiting & SOC 2 Controls.',
+      deadlines: 'University admissions via JEE/State CET (Jan–Jun); SaaS hiring runs year-round via product demos.'
+    },
+    quotes: [
+      { text: 'What separates a top SaaS Product Engineer from a CRUD developer is owning customer outcomes, tenant isolation, and billing edge cases end to end.' }
+    ]
+  },
+  'DevOps & SRE': {
+    subfields: [
+      'CI/CD & GitOps Release Automation',
+      'Site Reliability Engineering (SLOs & Incident MTTR)',
+      'Kubernetes & Internal Developer Platforms (IDPs)',
+      'Observability, OpenTelemetry & eBPF Performance',
+      'DevSecOps & Software Supply-Chain Security (SBOM)',
+      'Database Reliability Engineering (DBRE)'
+    ],
+    paths: {
+      jobs: 'Site Reliability Engineer (SRE), Platform Engineer, GitOps/Kubernetes Specialist, and DevSecOps Lead at fintech payment switches, high-traffic consumer apps, and global GCCs.',
+      startup: 'Developer platform consultancy, CI/CD release-engineering retainers, or eBPF/OpenTelemetry observability services.',
+      abroad: 'Steady international demand in US, UK, Germany, Ireland, Netherlands, and Singapore.'
+    },
+    privateTrack: {
+      roles: 'Junior DevOps Engineer, Associate SRE, Build & Release Engineer',
+      skills: 'Linux Kernel & Process Debugging, Go/Python automation, Kubernetes + ArgoCD GitOps, OpenTelemetry/Prometheus SLO alerts, and SLSA/SBOM supply-chain checks.',
+      proof: 'Reproducible GitOps cluster deployment featuring ArgoCD rollbacks, OpenTelemetry traces, SLO error-budget alerts, and a simulated outage post-mortem.'
+    },
+    govtTrack: {
+      exams: 'GATE CS for PSU/M.Tech tracks; NIC/NPCI high-availability infrastructure engineering positions.',
+      syllabus: 'Linux Internals & TCP/IP Troubleshooting, Containers & Kubernetes Scheduling, GitOps & Canary Rollouts, SLO Error Budgets & Incident Response.',
+      deadlines: 'GATE CS: Feb | CKA/CKAD Linux Foundation certifications: self-paced year-round.'
+    },
+    quotes: [
+      { text: 'Modern SRE is software engineering applied to operations—eliminating manual toil through code, SLO error budgets, and calm incident root-cause analysis.' }
+    ]
+  },
+  'Web3 & Blockchain': {
+    subfields: [
+      'Smart Contract Engineering (Solidity / EVM / Move)',
+      'Smart-Contract Security Auditing & Formal Verification',
+      'Core Protocol & Consensus Systems (Rust / Go)',
+      'Zero-Knowledge (ZK) & Applied Cryptography',
+      'MPC Key Custody & Account Abstraction (ERC-4337)',
+      'On-Chain Data Indexing & Web3 Full-Stack'
+    ],
+    paths: {
+      jobs: 'Smart Contract Security Auditor, Rust/Go Protocol Engineer, ZK Circuit Developer, and Enterprise DLT Architect at Web3 security firms, L2 labs, and CBDC/GIFT City rails.',
+      startup: 'Smart-contract audit boutique, enterprise tokenisation/supply-chain rails, or ZK privacy tooling.',
+      abroad: 'Strongly globalised remote hiring ecosystem with protocol labs and security firms in Switzerland, Singapore, UAE, UK, and US.'
+    },
+    privateTrack: {
+      roles: 'Junior Smart Contract Developer, Security Audit Trainee, Web3 Protocol Engineer',
+      skills: 'Solidity & EVM bytecode internals, Foundry fuzz/invariant testing, Rust/Go systems programming, cryptographic commitments, and VDA/FEMA compliance awareness.',
+      proof: 'Audited smart-contract repository with Foundry stateful invariant tests, gas profiling, and public contest audit findings (e.g., Code4rena/Sherlock).'
+    },
+    govtTrack: {
+      exams: 'GATE CS/DA for IIT/IISc cryptography research; RBI Innovation Hub / NPCI CBDC & NBF National Blockchain Framework programs.',
+      syllabus: 'Cryptographic Signatures & Hash Trees, Consensus Algorithms (BFT/PoS), EVM/Wasm Execution Environments, Formal Invariants & Attack Taxonomy.',
+      deadlines: 'GATE CS/DA: Feb | Global Web3 security fellowships & bounties run year-round.'
+    },
+    quotes: [
+      { text: 'In Web3 engineering, security auditing and Rust systems depth outlast token hype—one uncovered invariant bug protects millions in locked capital.' }
+    ]
+  },
+  'Full-Stack Development': {
+    subfields: [
+      'Product Full-Stack Engineering (TypeScript + SQL)',
+      'Design Systems & Web Performance Frontend',
+      'API Gateways & Backend-for-Frontend (BFF)',
+      'Payments Checkout, FinTech UX & Web Security',
+      'AI-Native Interactive Web & Streaming UI',
+      'Headless Commerce, Storefront SEO & Edge SSR'
+    ],
+    paths: {
+      jobs: 'Product Full-Stack Engineer, Frontend Performance Specialist, and Checkout/FinTech Web Engineer across Indian product companies, SaaS leaders, and global remote teams.',
+      startup: 'Bespoke product MVP studio, vertical micro-SaaS, or Core Web Vitals / WCAG accessibility rescue consultancies.',
+      abroad: 'Broad global opportunities across US, UK, EU, Canada, Australia, and Singapore.'
+    },
+    privateTrack: {
+      roles: 'Full-Stack Software Engineer, Frontend Product Engineer, Backend-for-Frontend Developer',
+      skills: 'Strict TypeScript, React/Next.js rendering & accessibility (WCAG), PostgreSQL indexing & EXPLAIN ANALYZE, Redis caching, OWASP auth hygiene, and Playwright E2E.',
+      proof: 'Deployed full-stack TypeScript + PostgreSQL app with Zod validation, HttpOnly session security, Core Web Vitals >90, and passing Playwright tests.'
+    },
+    govtTrack: {
+      exams: 'GATE CS optional for core CS; NIC e-Governance & Digital India public-service web engineering portals.',
+      syllabus: 'Accessible Semantic DOM/CSS, Browser Event Loop & State Architecture, Type-Safe APIs & Auth, Relational Query Tuning & Web Security.',
+      deadlines: 'JEE/State CET for engineering degrees (Jan–Jun); product engineering hiring runs continuously.'
+    },
+    quotes: [
+      { text: 'Clone tutorials flood the entry market; what employers pay for is strict TypeScript, relational query debugging, auth safety, and sub-second UX.' }
+    ]
+  },
+  'Quantum Computing': {
+    subfields: [
+      'Quantum Algorithms & Variational Applications',
+      'Quantum Error Correction (QEC) & Fault Tolerance',
+      'Quantum Compilers, Transpilers & HPC Simulators',
+      'Quantum Control Hardware, RF Microwave & FPGA',
+      'Experimental Qubit Physics (Superconducting/Photonic)',
+      'Quantum Communication (QKD) & Satellite Photonics'
+    ],
+    paths: {
+      jobs: 'Quantum Software Developer, NQM Thematic-Hub Research Associate, Cryo-RF/FPGA Engineer, and QKD Photonics Engineer across IISc/IIT T-Hubs, DRDO/ISRO labs, startups, and MNC R&D.',
+      startup: 'Indigenous QKD hardware, cryo-control FPGA electronics, Post-Quantum Cryptography (PQC) migration SaaS, or tensor-network optimisation.',
+      abroad: 'Focused research hubs in US, Switzerland, Netherlands (Delft), UK, Canada, Germany, and Japan.'
+    },
+    privateTrack: {
+      roles: 'Junior Quantum Software Developer, FPGA Quantum Control Engineer, Quantum Algorithm Scientist',
+      skills: 'Complex Linear Algebra & Hilbert Spaces, Quantum Mechanics, Qiskit/PennyLane/Cirq, Rust/C++ tensor compilers, or RF microwave/FPGA design.',
+      proof: 'Reproducible QEC decoder / variational benchmarking repository in Qiskit/C++ OR documented FPGA pulse-sequencing / QKD simulation project.'
+    },
+    govtTrack: {
+      exams: 'JEE Advanced / IISER IAT (B.Tech Eng Physics), GATE CS/PH/EC, JEST, CSIR-NET, and National Quantum Mission (NQM) T-Hub fellowships.',
+      syllabus: 'Hermitian/Unitary Linear Algebra, Quantum Gates & Density Matrices, Shor/Grover/QFT Algorithms, Surface Code QEC & Cryo-RF Hardware.',
+      deadlines: 'GATE: Feb | IISER IAT / JEE Adv: May–Jun | NQM T-Hub project calls: rolling.'
+    },
+    quotes: [
+      { text: 'Quantum hardware roles demand rigorous physics or RF/FPGA depth; software entrants must back Qiskit scripts with strong C++/Rust HPC or error-correction math.' }
+    ]
+  },
+  'Ethical Hacking & Pen-Testing': {
+    subfields: [
+      'Web & API Penetration Testing (OWASP / Business Logic)',
+      'Internal Network & Active Directory Red Teaming',
+      'Mobile Application Pentesting (Android & iOS)',
+      'Offensive Cloud, CI/CD & Kubernetes Security',
+      'Binary Exploitation, Vulnerability Research & IoT',
+      'Bug-Bounty Research & AI/LLM Red-Teaming'
+    ],
+    paths: {
+      jobs: 'Penetration Tester, Offensive AppSec Engineer, Red Team Operator, and Cloud Security Auditor across CERT-In empanelled firms, Big-4 cyber practices, and product security teams.',
+      startup: 'Boutique SaaS VAPT advisory (strictly under signed Rules of Engagement), automated Nuclei rulepacks, or CERT-In statutory audit practice.',
+      abroad: 'Strong demand in US, UK, UAE, Singapore, Netherlands, and Australia.'
+    },
+    privateTrack: {
+      roles: 'Trainee VAPT Engineer, Junior Security Analyst, Offensive Security Consultant',
+      skills: 'IT Act Sec 43/66 safe-harbour compliance, OWASP Web/API chaining, Burp Suite, Active Directory/Kerberos pivoting, Android Frida hooking, and Go/Python scripting.',
+      proof: 'Clean portfolio of legal CTF/HTB walkthroughs + 2 redacted sample VAPT executive & developer-remediation reports demonstrating chaining and CVSS scoring.'
+    },
+    govtTrack: {
+      exams: 'GATE CS/IT (M.Tech Cyber Security), NFSU admissions, NCIIPC / CERT-In / I4C cyber technical roles.',
+      syllabus: 'IT Act Sec 43/66 & CERT-In Reporting Rules, HTTP/TLS/Auth Protocols, OWASP Top 10 & API Security, Active Directory & Privilege Escalation.',
+      deadlines: 'GATE CS: Feb | NFSU NFAT: May–Jun | CERT-In empanelment/roles: check official portals.'
+    },
+    quotes: [
+      { text: 'Automated scanners only find commodity noise; real offensive careers are built on manual business-logic chaining and legal authorisation discipline.' }
+    ]
+  },
+  'Cryptography': {
+    subfields: [
+      'Applied Cryptography (Protocols & Systems)',
+      'Post-Quantum Cryptography (PQC) Migration',
+      'Zero-Knowledge (ZK) & MPC Threshold Systems',
+      'Hardware Crypto, TEEs & Side-Channel Engineering',
+      'PKI, HSM & Financial Key-Management Architecture',
+      'Foundational Cryptanalysis & Formal Verification'
+    ],
+    paths: {
+      jobs: 'Applied Cryptographer, PQC Migration Architect, HSM/PKI Engineer, and Silicon RoT Security Engineer across semiconductor GCCs, banking payment rails, and defense research.',
+      startup: 'NIST FIPS 203/204 Post-Quantum migration consulting, DPDP privacy SDKs, or formal cryptographic protocol auditing.',
+      abroad: 'Elite research & engineering hubs in Zurich, US, France, Germany, UK, and Singapore.'
+    },
+    privateTrack: {
+      roles: 'Junior Applied Cryptography Engineer, PKI/HSM Analyst, ZK Circuit Engineer',
+      skills: 'Finite Fields & Number Theory, Constant-Time Rust/C programming, TLS 1.3 & X.509 PKI, NIST PQC (ML-KEM/ML-DSA via liboqs), and side-channel power/timing analysis.',
+      proof: 'Completed Cryptopals/CryptoHack sets + constant-time Rust implementation or formal ProVerif/Tamarin verification of a hybrid PQC handshake.'
+    },
+    govtTrack: {
+      exams: 'GATE CS/MA, ISI Admission Test, CSIR-NET, and DRDO Scientific Analysis Group (SAG) & SETS Chennai cryptography posts.',
+      syllabus: 'Abstract Algebra & Lattices, Authenticated Encryption (AEAD) & HKDF, TLS/PKI Protocols, Post-Quantum Lattice Schemes & Side-Channel Countermeasures.',
+      deadlines: 'GATE CS/MA: Feb | ISI Entrance: May | DRDO RAC/SAG notices: rolling.'
+    },
+    quotes: [
+      { text: 'Never roll textbook crypto in production—great cryptographers pair rigorous algebra with branchless constant-time implementation and NIST-standard agility.' }
+    ]
+  },
+  'Edge Computing': {
+    subfields: [
+      'Edge AI Runtime & NPU Inference Engineering',
+      'Edge Orchestration & Fleet Ops (K3s / Atomic OTA)',
+      'Serverless CDN Edge & WebAssembly (WASI)',
+      '5G MEC & Telecom Edge Network Engineering',
+      'Local-First & Offline-Resilient Telemetry',
+      'Custom Edge Linux / Yocto & Hardware Security'
+    ],
+    paths: {
+      jobs: 'Edge Systems Engineer, Embedded Linux/Yocto Developer, Edge AI Runtime Engineer, and Wasm Platform Engineer across semiconductor GCCs, robotics, retail tech, and telecoms.',
+      startup: 'Offline-first industrial factory gateway integrators, DPDP privacy-preserving on-device video analytics, or developer edge Wasm infrastructure.',
+      abroad: 'Strong demand in US, Germany, Taiwan, Japan, and Singapore.'
+    },
+    privateTrack: {
+      roles: 'Embedded Linux / Edge Systems Engineer, Edge AI Runtime Engineer, Fleet Ops Engineer',
+      skills: 'Linux namespaces/Yocto read-only rootfs, C++/Rust/WebAssembly (WASI), K3s fleet orchestration & A/B OTA updates, ONNX/TensorRT NPU deployment, and MQTT.',
+      proof: 'Quantized INT8 vision/telemetry runtime running locally on an edge SBC with simulated network drop recovery and A/B rollback scripts.'
+    },
+    govtTrack: {
+      exams: 'GATE CS/EC, C-DAC CCAT (Embedded/VLSI), and C-DOT 5G/6G indigenous telecom edge R&D recruitments.',
+      syllabus: 'Embedded Linux & Rootfs Security, C++/Rust & WASI Isolates, K3s Edge Orchestration, Quantized NPU Runtimes & Local-First Sync.',
+      deadlines: 'GATE CS/EC: Feb | C-DAC CCAT: Jan & Jul.'
+    },
+    quotes: [
+      { text: 'The edge is not a mini data centre—success means engineering for power brownouts, flaky LTE, atomic rollbacks, and tight NPU thermal budgets.' }
+    ]
+  },
+  'Extended Reality (AR/VR/XR)': {
+    subfields: [
+      'XR Simulation & Interaction (Unity C# / UE5 C++)',
+      'Real-Time Graphics & HLSL/GLSL Shader Programming',
+      'Spatial Tracking & VIO / SLAM Computer Vision',
+      'WebXR, Spatial Web & 3D E-Commerce',
+      '3D Technical Art & CAD-to-XR Automation',
+      'Industrial Digital Twins & Spatial Telemetry'
+    ],
+    paths: {
+      jobs: 'XR Simulation Engineer, Real-Time Shader Programmer, Spatial SLAM Engineer, and Digital Twin Architect across defence/aviation simulators, automotive configurators, and headset OEMs.',
+      startup: 'B2B factory/medical VR safety training twins, automated CAD-to-glTF pipelines, or WebXR product configurators.',
+      abroad: 'Strong hiring across US, UK, Germany, Canada, Japan, and South Korea.'
+    },
+    privateTrack: {
+      roles: 'Junior Unity/Unreal XR Developer, Real-Time Graphics Engineer, WebXR Developer',
+      skills: '3D Linear Algebra & Quaternions, Unreal Engine 5 C++ / Unity C#, OpenXR SDK, HLSL/GLSL Shaders, RenderDoc frame profiling (90Hz budgets), and Three.js WebXR.',
+      proof: 'Locked-90fps OpenXR interactive training prototype or Three.js WebXR configurator accompanied by a RenderDoc frame-time profiling breakdown.'
+    },
+    govtTrack: {
+      exams: 'JEE Main/CET, GATE CS/EC, UCEED/CEED (for IIT IDC spatial UX & interaction design), and DRDO/BEL military simulator teams.',
+      syllabus: '4x4 Homogeneous Transforms & Quaternions, OpenXR Compositor & Physics, PBR Shading & Frame Profiling, CAD-to-glTF Decimation & Ergonomics.',
+      deadlines: 'GATE/UCEED/CEED: Jan–Feb | JEE Main: Jan & Apr.'
+    },
+    quotes: [
+      { text: 'Anyone can drop assets into a Unity scene; real XR careers come from hitting strict 90Hz frame budgets, C++ engine mastery, and CAD-to-twin enterprise value.' }
+    ]
   }
 };
 
